@@ -1,0 +1,5 @@
+Virtualisation creates a simulated or virtual, computing environment as opposed to a physical environment while containerization is the use of containers to deploy applications. The difference is while Virtualisation creates a virtual server that provides server resources, a container creates an application stack that delivers a particular service using shared resources of the server it is running on. In terms of system delivery, Containerization allows for the development of Micro Service solutions which break a system into smaller parts and make it possible build and maintain a system in a module fashion rather than the monolithic applications which run as one complete unit and cannot be decoupled.
+
+
+With Virtualisation the advantages are that it allows organisations to partition a single physical computer or server into several virtual machines which can then interact independently and run different operating systems or applications while sharing the resources of a single host machine. Other advantages are it is cheap, it makes costs predictable, allows for faster deployment of resources and provides for energy saving as less hardware is required.
+
